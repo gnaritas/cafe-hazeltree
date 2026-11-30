@@ -1,0 +1,9 @@
+{
+  "name": "cafe-hazeltree-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cafe Hazeltree — Bellingham, WA — late-night aquarium cafe (template v2)",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
